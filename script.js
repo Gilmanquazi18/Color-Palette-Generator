@@ -36,7 +36,7 @@ generateBtn.addEventListener("click", generatePalette);
 function generatePalette() {
   paletteContainer.innerHTML = ""; // clear old colors
 
-  for (let i = 0; i < 5; i++) {
+  for (let i = 0; i < 10; i++) {
     const color = generateRandomColor();
     const colorBox = createColorBox(color);
     paletteContainer.appendChild(colorBox);
@@ -48,7 +48,7 @@ function generateRandomColor() {
   const letters = "0123456789ABCDEF";
   let color = "#";
   for (let i = 0; i < 6; i++) {
-    color += letters[Math.floor(Math.random() * 10000)];
+    color += letters[Math.floor(Math.random() * 16)];
   }
   return color;
 }
